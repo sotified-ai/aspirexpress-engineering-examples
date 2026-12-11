@@ -1,0 +1,41 @@
+<!-- Example: Arabic page -->
+<html lang="ar" dir="rtl">
+
+<!-- Example: English page -->
+<html lang="en" dir="ltr">
+
+<!-- Example: isolating LTR fragments inside Arabic text -->
+<p>رقم الطلب: <bdi>ORD-10482</bdi></p>
+<p>للتواصل معنا: <span dir="ltr">+44 20 7946 0958</span></p>
+<p>البريد الإلكتروني: <span dir="ltr">support@example.com</span></p>
+
+<!-- Example: user-generated name of unknown direction -->
+<p>أهلاً بك، <bdi>{userName}</bdi></p>
+
+<!-- Example: Arabic form with per-field direction -->
+<form lang="ar" dir="rtl">
+  <label for="name">الاسم الكامل</label>
+  <input id="name" name="name" type="text" autocomplete="name" />
+
+  <label for="email">البريد الإلكتروني</label>
+  <input id="email" name="email" type="email" dir="ltr"
+         autocomplete="email" placeholder="name@example.com" />
+
+  <label for="phone">رقم الهاتف</label>
+  <input id="phone" name="phone" type="tel" dir="ltr"
+         autocomplete="tel" inputmode="tel" />
+
+  <label for="password">كلمة المرور</label>
+  <input id="password" name="password" type="password" dir="ltr"
+         autocomplete="new-password" />
+
+  <button type="submit">إنشاء الحساب</button>
+</form>
+
+<!-- Example: hreflang set, identical on both language versions -->
+<link rel="alternate" hreflang="en"
+      href="https://example.com/blog/example-article/" />
+<link rel="alternate" hreflang="ar"
+      href="https://example.com/ar/blog/example-article/" />
+<link rel="alternate" hreflang="x-default"
+      href="https://example.com/blog/example-article/" />
