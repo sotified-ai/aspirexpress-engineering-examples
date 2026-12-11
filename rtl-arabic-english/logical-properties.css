@@ -1,0 +1,24 @@
+/* Example: before — physical properties, breaks in RTL */
+.card {
+  margin-left: 1rem;
+  padding: 1rem 1.5rem 1rem 1rem; /* top right bottom left */
+  border-left: 4px solid #2563eb;
+  text-align: left;
+}
+.card .badge {
+  position: absolute;
+  right: 1rem;
+}
+
+/* Example: after — logical properties, correct in LTR and RTL */
+.card {
+  margin-inline-start: 1rem;
+  padding-block: 1rem;
+  padding-inline: 1rem 1.5rem; /* start, then end */
+  border-inline-start: 4px solid #2563eb;
+  text-align: start;
+}
+.card .badge {
+  position: absolute;
+  inset-inline-end: 1rem;
+}
