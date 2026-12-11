@@ -1,0 +1,21 @@
+/* Example: form alignment and selective icon mirroring */
+label, .help-text { text-align: start; }
+input[dir="ltr"] { text-align: start; } /* start = left inside an LTR field */
+
+/* Mirror directional icons only in RTL */
+[dir="rtl"] .icon--forward,
+[dir="rtl"] .icon--chevron {
+  transform: scaleX(-1);
+}
+/* .icon--play, .icon--check, .icon--clock: never mirrored */
+
+/* Example: script-scoped typography */
+:lang(ar) {
+  font-family: "IBM Plex Sans Arabic", "Segoe UI", Tahoma, sans-serif;
+  line-height: 1.9;
+  letter-spacing: 0;
+}
+:lang(en) .label--caps {
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
