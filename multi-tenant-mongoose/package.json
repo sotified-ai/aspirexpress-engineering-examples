@@ -1,0 +1,6 @@
+{
+  "name": "multi-tenant-mongoose-example",
+  "private": true,
+  "type": "module",
+  "dependencies": { "mongoose": "^8.0.0" }
+}
