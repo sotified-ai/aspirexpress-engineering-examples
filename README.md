@@ -13,6 +13,8 @@ test it instead of copying fragments out of an article.
 | [`rtl-arabic-english/`](rtl-arabic-english/) | Designing Production RTL Arabic and English Web Applications Without Breaking Layouts | Publishing Dec 2026 |
 | [`mern-python-workers/`](mern-python-workers/) | MERN & Python Hybrid Architecture: When to Split Node APIs and Python AI Workers | Publishing Dec 2026 |
 
+| [`multi-tenant-mongoose/`](multi-tenant-mongoose/) | Multi-Tenant SaaS on MongoDB: Tenant Isolation With Mongoose, Without Leaking Data Between Customers | Publishing Dec 2026 |
+
 ## Notes
 
 - Examples are simplified for teaching: they show the pattern, not a full
